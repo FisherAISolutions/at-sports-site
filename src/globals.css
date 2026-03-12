@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy-deep: #050A18;
+  --navy-card: #1E2533;
+  --velocity-red: #FF1E1E;
+  --white: #FFFFFF;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply text-foreground;
+    font-family: 'Inter', sans-serif;
+    background-color: var(--navy-deep);
+    color: var(--white);
+    letter-spacing: 0.01em;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: -0.04em;
+  }
+}
+
+@layer utilities {
+  .font-mono-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant: all-small-caps;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+  }
+
+  .text-gradient-red {
+    background: linear-gradient(135deg, #FF1E1E 0%, #FF6B4A 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .glow-red {
+    box-shadow: 0 0 40px rgba(255, 30, 30, 0.15), 0 0 80px rgba(255, 30, 30, 0.05);
+  }
+
+  .grid-line {
+    border-color: rgba(255, 255, 255, 0.08);
+  }
+
+  .bg-navy-deep { background-color: #050A18; }
+  .bg-navy-card { background-color: #1E2533; }
+  .text-velocity-red { color: #FF1E1E; }
+  .bg-velocity-red { background-color: #FF1E1E; }
+  .border-velocity-red { border-color: #FF1E1E; }
+
+  .premium-card {
+    background: linear-gradient(135deg, rgba(30, 37, 51, 0.4) 0%, rgba(10, 15, 28, 0.6) 100%);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .premium-card:hover {
+    border-color: rgba(255, 30, 30, 0.2);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 30, 30, 0.1);
+  }
+
+  .section-spacing {
+    padding-top: 7rem;
+    padding-bottom: 7rem;
+  }
+
+  @media (min-width: 768px) {
+    .section-spacing {
+      padding-top: 10rem;
+      padding-bottom: 10rem;
+    }
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050A18;
+}
+::-webkit-scrollbar-thumb {
+  background: #1E2533;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FF1E1E;
+}
