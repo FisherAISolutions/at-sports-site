@@ -1,39 +1,94 @@
-**Welcome to your Base44 project** 
+# AT Sports Website
 
-**About**
+Official website for **AT Sports**, a platform that connects **local businesses with school athletic programs** through sponsorship-powered fundraising.
 
-View and Edit  your app on [Base44.com](http://Base44.com) 
+The site introduces the mission of AT Sports, explains the concept behind the program, and provides businesses and schools with an easy way to reach out for sponsorship and partnership opportunities.
 
-This project contains everything you need to run your app locally.
+---
 
-**Edit the code in your local development environment**
+## Mission
 
-Any change pushed to the repo will also be reflected in the Base44 Builder.
+AT Sports was created to solve a simple problem:
 
-**Prerequisites:** 
+- **School athletic programs need funding**
+- **Local businesses want meaningful advertising in their communities**
 
-1. Clone the repository using the project's Git URL 
-2. Navigate to the project directory
-3. Install dependencies: `npm install`
-4. Create an `.env.local` file and set the right environment variables
+By placing sponsor logos on athletic apparel and spirit wear, AT Sports turns everyday clothing into **high-visibility advertising while funding school sports programs.**
 
-```
-VITE_BASE44_APP_ID=your_app_id
-VITE_BASE44_APP_BASE_URL=your_backend_url
+This creates a **win-win-win** for:
 
-e.g.
-VITE_BASE44_APP_ID=cbef744a8545c389ef439ea6
-VITE_BASE44_APP_BASE_URL=https://my-to-do-list-81bfaad7.base44.app
-```
+- Businesses
+- Schools
+- Communities
 
-Run the app: `npm run dev`
+---
 
-**Publish your changes**
+## Tech Stack
 
-Open [Base44.com](http://Base44.com) and click on Publish.
+This website is built with modern web technologies:
 
-**Docs & Support**
+- **React**
+- **Vite**
+- **React Router**
+- **Tailwind CSS**
+- **Framer Motion**
+- **Lucide Icons**
 
-Documentation: [https://docs.base44.com/Integrations/Using-GitHub](https://docs.base44.com/Integrations/Using-GitHub)
+---
 
-Support: [https://app.base44.com/support](https://app.base44.com/support)
+## Project Structure
+
+
+src/
+components/ → Shared UI components
+assets/ → Images and media
+pages/ → Main site pages
+Layout.jsx → Site navigation and footer
+Home.jsx → Landing page
+About.jsx → Company story and mission
+Contact.jsx → Email contact page
+
+
+---
+
+## Development Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/atsports-site.git
+cd atsports-site
+2. Install dependencies
+npm install
+3. Run development server
+npm run dev
+
+The site will run locally at:
+
+http://localhost:5173
+Deployment
+
+The project can be deployed easily on:
+
+Vercel
+
+Netlify
+
+Cloudflare Pages
+
+Any static hosting provider
+
+Build the project with:
+
+npm run build
+Contact
+
+For sponsorship inquiries or school partnerships:
+
+📧 info@atsports.space
+
+License
+
+This project is proprietary and maintained by AT Sports & FisherAISolutions.online
+
+All rights reserved.

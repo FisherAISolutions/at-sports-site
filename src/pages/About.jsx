@@ -183,11 +183,24 @@ export default function About() {
               Whether you're a business looking for community exposure or a school in need of athletic funding, we'd love to connect.
             </p>
             <div className="flex flex-wrap justify-center gap-5">
-              <a href="mailto:info@atsports.com?subject=Sponsor Inquiry" className="group relative px-10 py-5 bg-velocity-red text-white font-semibold rounded-xl overflow-hidden transition-all duration-300 hover:shadow-2xl hover:shadow-red-500/30 hover:-translate-y-1 text-base">
+              {/* Sponsor */}
+              <a
+                href="mailto:info@atsports.com?subject=Sponsor Inquiry"
+                target="_blank"
+                rel="noreferrer"
+                className="group relative px-10 py-5 bg-velocity-red text-white font-semibold rounded-xl overflow-hidden transition-all duration-300 hover:shadow-2xl hover:shadow-red-500/30 hover:-translate-y-1 text-base"
+              >
                 <span className="relative z-10">Become a Sponsor</span>
                 <div className="absolute inset-0 bg-gradient-to-r from-red-600 to-red-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
               </a>
-              <a href="mailto:info@atsports.com?subject=School Partnership Inquiry" className="group px-10 py-5 border-2 border-white/10 text-white font-semibold rounded-xl hover:bg-white/[0.03] hover:border-white/20 transition-all duration-300 hover:-translate-y-1 text-base">
+
+              {/* School Partnership */}
+              <a
+                href="mailto:info@atsports.com?subject=School Partnership Inquiry"
+                target="_blank"
+                rel="noreferrer"
+                className="group px-10 py-5 border-2 border-white/10 text-white font-semibold rounded-xl hover:bg-white/[0.03] hover:border-white/20 transition-all duration-300 hover:-translate-y-1 text-base"
+              >
                 Partner Your School
               </a>
             </div>

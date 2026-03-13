@@ -40,9 +40,7 @@ export default function Layout({ children, currentPageName }) {
               to={createPageUrl("Home")}
               className="flex items-center gap-3 group"
             >
-              <div className="w-10 h-10 rounded-lg flex items-center justify-center font-bold text-white text-lg font-['Plus_Jakarta_Sans'] tracking-tight group-hover:scale-105 transition-transform" style={{ backgroundColor: '#070707' }}>
-                
-              </div>
+              <div className="w-10 h-10 rounded-lg flex items-center justify-center font-bold text-white text-lg font-['Plus_Jakarta_Sans'] tracking-tight group-hover:scale-105 transition-transform" style={{ backgroundColor: '#070707' }} />
               <span className="text-xl font-extrabold tracking-tight font-['Plus_Jakarta_Sans']">
                 AT SPORTS
               </span>
@@ -66,8 +64,12 @@ export default function Layout({ children, currentPageName }) {
                   )}
                 </Link>
               ))}
+
+              {/* Sponsor Inquiry */}
               <a
-                href="mailto:info@atsports.com"
+                href="mailto:info@atsports.com?subject=Sponsor Inquiry"
+                target="_blank"
+                rel="noreferrer"
                 className="ml-6 px-6 py-3 text-white text-sm font-semibold rounded-xl hover:bg-red-600 transition-all duration-300 hover:shadow-xl hover:shadow-red-500/25 hover:-translate-y-0.5"
                 style={{ backgroundColor: '#FF1E1E' }}
               >
@@ -101,16 +103,18 @@ export default function Layout({ children, currentPageName }) {
                     key={link.page}
                     to={createPageUrl(link.page)}
                     className={`block text-lg font-medium py-2 ${
-                      currentPageName === link.page
-                        ? "text-white"
-                        : "text-white/50"
+                      currentPageName === link.page ? "text-white" : "text-white/50"
                     }`}
                   >
                     {link.label}
                   </Link>
                 ))}
+
+                {/* Mobile Sponsor Inquiry */}
                 <a
-                  href="mailto:info@atsports.com"
+                  href="mailto:info@atsports.com?subject=Sponsor Inquiry"
+                  target="_blank"
+                  rel="noreferrer"
                   className="block mt-4 px-5 py-3 text-white text-center text-sm font-semibold rounded-lg"
                   style={{ backgroundColor: '#FF1E1E' }}
                 >
@@ -131,16 +135,13 @@ export default function Layout({ children, currentPageName }) {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
             <div>
               <div className="flex items-center gap-3 mb-4">
-                <div className="w-8 h-8 rounded-lg flex items-center justify-center font-bold text-white text-sm" style={{ backgroundColor: '#FF1E1E' }}>
-                  
-                </div>
+                <div className="w-8 h-8 rounded-lg flex items-center justify-center font-bold text-white text-sm" style={{ backgroundColor: '#FF1E1E' }} />
                 <span className="text-lg font-extrabold tracking-tight font-['Plus_Jakarta_Sans']">
                   AT SPORTS
                 </span>
               </div>
               <p className="text-white/40 text-sm leading-relaxed max-w-xs">
-                Connecting local businesses with school athletic programs through
-                sponsorship-powered fundraising.
+                Connecting local businesses with school athletic programs through sponsorship-powered fundraising.
               </p>
             </div>
             <div>
@@ -165,12 +166,15 @@ export default function Layout({ children, currentPageName }) {
               </p>
               <a
                 href="mailto:info@atsports.com"
+                target="_blank"
+                rel="noreferrer"
                 className="text-sm text-white/40 hover:text-white transition-colors"
               >
-                info@atsports.space
+                info@atsports.com
               </a>
             </div>
           </div>
+
           <div className="mt-16 pt-8 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-xs text-white/20">
               © {new Date().getFullYear()} AT Sports. All rights reserved.
