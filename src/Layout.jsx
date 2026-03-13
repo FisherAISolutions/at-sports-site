@@ -29,7 +29,7 @@ export default function Layout({ children, currentPageName }) {
       <nav
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
           scrolled
-            ? "bg-[#050A18]/98 backdrop-blur-2xl border-b border-white/[0.08] shadow-lg shadow-black/10"
+            ? "bg-[#050A18]/98 backdrop-blur-2xl border-b border-black/[0.08] shadow-lg shadow-black/10"
             : "bg-transparent"
         }`}
       >
@@ -40,8 +40,8 @@ export default function Layout({ children, currentPageName }) {
               to={createPageUrl("Home")}
               className="flex items-center gap-3 group"
             >
-              <div className="w-10 h-10 rounded-lg flex items-center justify-center font-bold text-white text-lg font-['Plus_Jakarta_Sans'] tracking-tight group-hover:scale-105 transition-transform" style={{ backgroundColor: '#FF1E1E' }}>
-                AT
+              <div className="w-10 h-10 rounded-lg flex items-center justify-center font-bold text-white text-lg font-['Plus_Jakarta_Sans'] tracking-tight group-hover:scale-105 transition-transform" style={{ backgroundColor: '#070707' }}>
+                
               </div>
               <span className="text-xl font-extrabold tracking-tight font-['Plus_Jakarta_Sans']">
                 AT SPORTS
@@ -132,7 +132,7 @@ export default function Layout({ children, currentPageName }) {
             <div>
               <div className="flex items-center gap-3 mb-4">
                 <div className="w-8 h-8 rounded-lg flex items-center justify-center font-bold text-white text-sm" style={{ backgroundColor: '#FF1E1E' }}>
-                  AT
+                  
                 </div>
                 <span className="text-lg font-extrabold tracking-tight font-['Plus_Jakarta_Sans']">
                   AT SPORTS
@@ -167,7 +167,7 @@ export default function Layout({ children, currentPageName }) {
                 href="mailto:info@atsports.com"
                 className="text-sm text-white/40 hover:text-white transition-colors"
               >
-                info@atsports.com
+                info@atsports.space
               </a>
             </div>
           </div>

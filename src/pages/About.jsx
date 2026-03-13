@@ -2,9 +2,13 @@ import React from "react";
 import { motion } from "framer-motion";
 import FoundersSection from "../components/shared/FoundersSection";
 
+// ✅ Local images
+import TylerImg from '../assets/images/tyler.jpg';
+import AdamImg from '../assets/images/adam.jpg';
+
 const IMAGES = {
-  tyler: "https://media.base44.com/images/public/69b28d253d94c84aa9a0f27c/2a79668a3_generated_2082f3f7.png",
-  adam: "https://media.base44.com/images/public/69b28d253d94c84aa9a0f27c/2da6e8888_generated_d3aac1c6.png",
+  tyler: TylerImg,
+  adam: AdamImg,
 };
 
 const timeline = [
@@ -41,11 +45,10 @@ export default function About() {
   return (
     <div>
       {/* Hero */}
-      <section className="pt-40 pb-24 md:pt-52 md:pb-32 relative overflow-hidden bg-gray-50">
-        {/* lines */}
+      <section className="pt-40 pb-24 md:pt-52 md:pb-32 relative overflow-hidden bg-[#050A18]">
         <div className="absolute inset-0 pointer-events-none">
-          <div className="absolute top-0 left-1/4 w-px h-full bg-gray-200/20" />
-          <div className="absolute top-0 left-3/4 w-px h-full bg-gray-200/20" />
+          <div className="absolute top-0 left-1/4 w-px h-full bg-black-200/20" />
+          <div className="absolute top-0 left-3/4 w-px h-full bg-black-200/20" />
         </div>
 
         <div className="max-w-5xl mx-auto px-6 lg:px-10 text-center relative z-10">
@@ -56,7 +59,7 @@ export default function About() {
             className="inline-flex items-center gap-2 mb-8"
           >
             <div className="h-px w-8 bg-velocity-red" />
-            <span className="font-mono-label text-[10px] text-velocity-red tracking-wider">
+            <span className="font-mono-label text-[10px] text-white tracking-wider">
               About AT Sports
             </span>
           </motion.div>
@@ -65,16 +68,16 @@ export default function About() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.35, duration: 0.7 }}
-            className="text-5xl md:text-6xl lg:text-7xl font-extrabold leading-[0.96] mb-8 tracking-tight text-gray-900"
+            className="text-5xl md:text-6xl lg:text-7xl font-extrabold leading-[0.96] mb-8 tracking-tight text-white-900"
           >
-            Why We <span className="text-gradient-red">Exist</span>
+            Why We <span className="text-gradient-white">Exist</span>
           </motion.h1>
 
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5, duration: 0.7 }}
-            className="text-xl md:text-2xl text-gray-800 max-w-3xl mx-auto leading-relaxed font-light"
+            className="text-xl md:text-2xl text-white-800 max-w-3xl mx-auto leading-relaxed font-light"
           >
             AT Sports was created to solve a simple problem: school athletic programs need funding, and local businesses need effective, community-focused advertising. We connect both.
           </motion.p>
@@ -101,7 +104,6 @@ export default function About() {
 
           <div className="relative">
             <div className="absolute left-4 md:left-6 top-0 bottom-0 w-px bg-gradient-to-b from-velocity-red/40 via-white/10 to-velocity-red/40" />
-
             <div className="space-y-16">
               {timeline.map((item, i) => (
                 <motion.div
@@ -164,7 +166,7 @@ export default function About() {
         </div>
       </section>
 
-      {/* Founders */}
+      {/* Founders Section */}
       <FoundersSection tylerImage={IMAGES.tyler} adamImage={IMAGES.adam} variant="about" />
 
       {/* CTA */}
