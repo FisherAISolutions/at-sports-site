@@ -9,8 +9,8 @@ import CTASection from "../components/home/CTASection";
 
 // Import local images
 import StadiumImg from '../assets/images/stadium.png';
-import ShirtFrontImg from '../assets/images/shirt-front.png';
-import ShirtBackImg from '../assets/images/shirt-back.png';
+import ShirtFrontImg from '../assets/images/shirtfront.png';
+import ShirtBackImg from '../assets/images/shirtback.png';
 import TylerImg from '../assets/images/tyler.jpg';
 import AdamImg from '../assets/images/adam.jpg';
 

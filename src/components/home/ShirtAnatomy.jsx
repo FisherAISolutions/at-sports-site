@@ -23,11 +23,11 @@ export default function ShirtAnatomy({ shirtFrontImage, shirtBackImage }) {
               The Anatomy of a Partnership
             </span>
           </div>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-6 tracking-tight text-black">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-6 tracking-tight text-white">
             One Shirt.{" "}
-            <span className="text-black/60">Three Winners.</span>
+            <span className="text-white/60">Three Winners.</span>
           </h2>
-          <p className="text-black/70 max-w-2xl mx-auto text-lg md:text-xl font-light leading-relaxed">
+          <p className="text-white/70 max-w-2xl mx-auto text-lg md:text-xl font-light leading-relaxed">
             Every shirt features the school's mascot on the front 12"x12" 3 color design, and local
             sponsor logos on the back — creating value for everyone&nbsp;involved.
           </p>
@@ -40,8 +40,8 @@ export default function ShirtAnatomy({ shirtFrontImage, shirtBackImage }) {
               onClick={() => setShowBack(false)}
               className={`px-6 py-2.5 rounded-lg text-sm font-semibold transition-all duration-300 ${
                 !showBack
-                  ? "bg-velocity-red text-black shadow-lg shadow-red-500/20"
-                  : "text-black/70 hover:text-black"
+                  ? "bg-velocity-red text-white shadow-lg shadow-red-500/20"
+                  : "text-white/70 hover:text-white"
               }`}
             >
               Front View
@@ -50,8 +50,8 @@ export default function ShirtAnatomy({ shirtFrontImage, shirtBackImage }) {
               onClick={() => setShowBack(true)}
               className={`px-6 py-2.5 rounded-lg text-sm font-semibold transition-all duration-300 ${
                 showBack
-                  ? "bg-velocity-red text-black shadow-lg shadow-red-500/20"
-                  : "text-black/70 hover:text-black"
+                  ? "bg-velocity-red text-white shadow-lg shadow-red-500/20"
+                  : "text-black/70 hover:text-white"
               }`}
             >
               Back View
@@ -90,7 +90,7 @@ export default function ShirtAnatomy({ shirtFrontImage, shirtBackImage }) {
                     <p className="font-mono-label text-[10px] text-velocity-red">
                       Front
                     </p>
-                    <p className="text-xs text-black/70">School Mascot Logo</p>
+                    <p className="text-xs text-white/70">School Mascot Logo</p>
                   </div>
                 </div>
               </div>
@@ -103,7 +103,7 @@ export default function ShirtAnatomy({ shirtFrontImage, shirtBackImage }) {
                     <p className="font-mono-label text-[10px] text-velocity-red">
                       Back
                     </p>
-                    <p className="text-xs text-black/70">
+                    <p className="text-xs text-white/70">
                       Sponsor Logo Placements
                     </p>
                   </div>
@@ -117,7 +117,7 @@ export default function ShirtAnatomy({ shirtFrontImage, shirtBackImage }) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.3, duration: 0.6 }}
-            className="mt-16 text-center text-black/70 max-w-2xl text-lg font-light leading-relaxed"
+            className="mt-16 text-center text-white/70 max-w-2xl text-lg font-light leading-relaxed"
           >
             Local businesses sponsor athletic shirts that are donated to schools
             and sold to raise money for sports programs.

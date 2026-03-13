@@ -33,12 +33,12 @@ export default function MissionSection() {
               Our Mission
             </span>
           </div>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-10 tracking-tight text-black">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-10 tracking-tight text-white">
             Strengthening Communities
             <br />
-            <span className="text-black/80">Through Athletics</span>
+            <span className="text-white/80">Through Athletics</span>
           </h2>
-          <p className="text-xl md:text-2xl text-black/90 leading-relaxed max-w-3xl mx-auto font-light">
+          <p className="text-xl md:text-2xl text-white/90 leading-relaxed max-w-3xl mx-auto font-light">
             Our mission is to strengthen communities by connecting local
             businesses with school athletic programs. Through
             sponsorship-powered fundraising, we help schools generate funding

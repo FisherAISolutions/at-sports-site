@@ -33,7 +33,7 @@ export default function FoundersSection({ tylerImage, adamImage, variant = "home
               {variant === "home" ? "The Front Office" : "The Founders"}
             </span>
           </div>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight text-black">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight text-white">
             Meet the Founders
           </h2>
         </motion.div>
@@ -63,8 +63,8 @@ export default function FoundersSection({ tylerImage, adamImage, variant = "home
                 <p className="font-mono-label text-[9px] text-velocity-red mb-3 tracking-wider">
                   {founder.title}
                 </p>
-                <h3 className="text-2xl font-bold mb-4 tracking-tight text-black">{founder.name}</h3>
-                <p className="text-black/70 text-base leading-relaxed font-light">
+                <h3 className="text-2xl font-bold mb-4 tracking-tight text-white">{founder.name}</h3>
+                <p className="text-white/70 text-base leading-relaxed font-light">
                   {founder.bio}
                 </p>
               </div>

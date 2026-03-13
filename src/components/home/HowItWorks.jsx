@@ -59,7 +59,7 @@ export default function HowItWorks() {
               <div className="absolute inset-0 bg-gradient-to-br from-velocity-red/[0.05] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-2xl pointer-events-none" />
 
               <div className="relative">
-                <p className="font-mono-label text-3xl text-white/[0.07] mb-8 tracking-tight">
+                <p className="font-mono-label text-3xl text-white/[90] mb-8 tracking-tight">
                   {step.num}
                 </p>
                 <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-white/[0.08] to-white/[0.02] border border-white/[0.06] flex items-center justify-center mb-8 group-hover:border-velocity-red/30 group-hover:shadow-lg group-hover:shadow-velocity-red/10 transition-all duration-500">

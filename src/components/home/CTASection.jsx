@@ -27,21 +27,21 @@ export default function CTASection() {
             <br />
             <span className="text-gradient-red">Athletics</span>
           </h2>
-          <p className="text-xl md:text-2xl text-black/90 max-w-2xl mx-auto mb-14 leading-relaxed font-light">
+          <p className="text-xl md:text-2xl text-white/90 max-w-2xl mx-auto mb-14 leading-relaxed font-light">
             Join the growing network of businesses and schools building stronger
             communities through athletic&nbsp;sponsorship.
           </p>
           <div className="flex flex-wrap justify-center gap-5">
             <a
               href="mailto:info@atsports.com?subject=Sponsor Inquiry"
-              className="group relative px-10 py-5 bg-velocity-red text-black font-semibold rounded-xl overflow-hidden transition-all duration-300 hover:shadow-2xl hover:shadow-red-500/30 hover:-translate-y-1 text-base"
+              className="group relative px-10 py-5 bg-velocity-red text-white font-semibold rounded-xl overflow-hidden transition-all duration-300 hover:shadow-2xl hover:shadow-red-500/30 hover:-translate-y-1 text-base"
             >
               <span className="relative z-10">Become a Sponsor</span>
-              <div className="absolute inset-0 bg-gradient-to-r from-black-600 to-black-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+              <div className="absolute inset-0 bg-gradient-to-r from-red-600 to-red-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
             </a>
             <a
               href="mailto:info@atsports.com?subject=School Partnership Inquiry"
-              className="group px-10 py-5 border-2 border-white/10 text-black font-semibold rounded-xl hover:bg-velocity-red/[0.03] hover:border-white/20 transition-all duration-300 hover:-translate-y-1 text-base"
+              className="group px-10 py-5 border-2 border-red/10 text-white font-semibold rounded-xl hover:bg-red/[0.03] hover:border-red/20 transition-all duration-300 hover:-translate-y-1 text-base"
             >
               Partner Your School
             </a>
